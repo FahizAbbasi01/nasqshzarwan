@@ -10,4 +10,4 @@ Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / `(r
 The site will be live at `https://fahizabbasi01.github.io/nasqshzarwan/`.
 
 ## Edit products
-All products are listed in the `P` array near the bottom of `index.html`. Images live in `images/`.
+All products are listed in the `P` array near the bottom of `index.html`. Card pictures are small WebP files in `images/thumb/` (about 440 px wide), and the large pictures shown when a dress is tapped are in `images/full/` (1000 px). Use the same file name in both folders.
