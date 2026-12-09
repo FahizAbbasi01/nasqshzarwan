@@ -8,7 +8,13 @@
 <meta name="theme-color" content="#5B1A4A">
 <meta property="og:title" content="Naqsh Zarwan Online Boutique">
 <meta property="og:description" content="Your Choice, Our Creativity. Women &amp; baby girls' collections and custom stitching.">
-<meta property="og:image" content="images/icon.png">
+<meta property="og:image" content="https://nasqshzarwan.vercel.app/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://nasqshzarwan.vercel.app/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://nasqshzarwan.vercel.app/">
 <link rel="icon" href="images/icon.png">
 <link rel="preload" as="image" href="images/full/w-lilac-bridal.webp" fetchpriority="high">
 <link rel="preload" as="image" href="images/logo.webp">
@@ -100,6 +106,10 @@ button{font-family:inherit}
 .social{text-decoration:none;display:flex;flex-direction:column;gap:10px;padding:16px;border-radius:18px}
 .social b{display:block;font-size:15px;font-weight:500}
 .social span{display:block;font-size:13px}
+.store-share{margin:16px 16px 0;padding:24px 20px;border-radius:22px;background:#5B1A4A;color:#fff;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;box-shadow:0 12px 28px rgba(91,26,74,.25)}
+.qr-frame{background:#fff;padding:12px;border-radius:18px;border:3px solid #E9C46A}.qr-frame img{display:block;width:200px;height:200px}
+.share-btn{font-family:inherit;cursor:pointer;min-height:48px;border-radius:14px;border:1px solid #E9C46A;background:transparent;color:#fff;font-size:15px}
+.share-btn:first-child{background:#E9C46A;color:#3E0F33;border:0;font-weight:500}
 .visit{display:flex;align-items:center;gap:16px;margin:16px 16px 20px;padding:16px;background:#FFF8EC;border:1px solid #F3E2BF;border-radius:18px}
 .visit img{width:100px;height:100px;display:block;flex:none;border-radius:8px}
 footer{text-align:center;padding:0 20px 96px;display:flex;flex-direction:column;gap:4px;align-items:center}
@@ -157,6 +167,7 @@ footer{text-align:center;padding:0 20px 96px;display:flex;flex-direction:column;
   <a href="#catalogue" style="background:#F1E9F6;color:#5B1A4A">All Designs</a>
   <a href="#custom" style="background:#FFF2D6;color:#7A5418">Custom</a>
   <a href="#contact" style="background:#EAF1FD;color:#1D4E9E">Follow</a>
+  <a href="#shareTitle" style="background:#5B1A4A;color:#fff">Share</a>
 </nav>
 
 <a href="#women" class="banner tap rev">
@@ -232,6 +243,18 @@ footer{text-align:center;padding:0 20px 96px;display:flex;flex-direction:column;
       <span><b style="color:#1D4E9E">Facebook</b><span style="color:#3A63A8">naqshzaerwan</span></span>
     </a>
   </div>
+</section>
+
+<section class="store-share rev" aria-labelledby="shareTitle">
+  <div class="kicker" style="color:#E9C46A">OUR ONLINE STORE</div>
+  <h2 id="shareTitle" class="serif" style="margin:4px 0 6px;font-weight:600;font-size:28px">Scan &amp; share our store</h2>
+  <div class="qr-frame"><img loading="lazy" decoding="async" width="200" height="200" src="images/store-qr.png" alt="QR code that opens the Naqsh Zarwan online store"></div>
+  <div style="font-size:14px;color:#F3D58C;letter-spacing:.5px">nasqshzarwan.vercel.app</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%">
+    <button type="button" class="tap share-btn" id="shareStore">Share link</button>
+    <a class="tap share-btn" style="text-decoration:none;display:flex;align-items:center;justify-content:center" href="https://wa.me/?text=Naqsh%20Zarwan%20Online%20Boutique%20%E2%80%93%20women%20%26%20baby%20girls%20collection%3A%20https%3A%2F%2Fnasqshzarwan.vercel.app%2F">Send on WhatsApp</a>
+  </div>
+  <div id="copied" role="status" style="font-size:13px;color:#F3D58C;min-height:18px"></div>
 </section>
 
 <div class="visit rev">
@@ -386,17 +409,20 @@ footer{text-align:center;padding:0 20px 96px;display:flex;flex-direction:column;
 
   // save contact
   document.getElementById('saveBtn').onclick=function(){
-    var vcf='BEGIN:VCARD\nVERSION:3.0\nFN:Naqsh Zarwan Boutique\nORG:Naqsh Zarwan Online Boutique\nTEL;TYPE=CELL:+923313243523\nURL:'+location.href+'\nEND:VCARD';
+    var vcf='BEGIN:VCARD\nVERSION:3.0\nFN:Naqsh Zarwan Boutique\nORG:Naqsh Zarwan Online Boutique\nTEL;TYPE=CELL:+923313243523\nURL:https://nasqshzarwan.vercel.app/\nEND:VCARD';
     var url=URL.createObjectURL(new Blob([vcf],{type:'text/vcard'}));
     var a=document.createElement('a');a.href=url;a.download='Naqsh-Zarwan.vcf';document.body.appendChild(a);a.click();a.remove();
     setTimeout(function(){URL.revokeObjectURL(url);},2000);
     document.getElementById('saveLabel').textContent='Saved ✓';
   };
   // share
-  document.getElementById('shareBtn').onclick=function(){
-    if(navigator.share){navigator.share({title:'Naqsh Zarwan',text:'Naqsh Zarwan Online Boutique',url:location.href}).catch(function(){});}
-    else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){alert('Link copied');});}
-  };
+  var SITE='https://nasqshzarwan.vercel.app/';
+  function shareSite(){
+    if(navigator.share){navigator.share({title:'Naqsh Zarwan',text:'Naqsh Zarwan Online Boutique',url:SITE}).catch(function(){});}
+    else if(navigator.clipboard){navigator.clipboard.writeText(SITE).then(function(){var c=document.getElementById('copied');c.textContent='Link copied ✓';setTimeout(function(){c.textContent='';},2500);});}
+  }
+  document.getElementById('shareBtn').onclick=shareSite;
+  document.getElementById('shareStore').onclick=shareSite;
 
   // scroll reveal
   var revs=document.querySelectorAll('.rev');
