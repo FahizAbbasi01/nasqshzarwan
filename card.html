@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Naqsh Zarwan | Online Boutique for Women &amp; Baby Girls</title>
+<meta name="description" content="Naqsh Zarwan Online Boutique: women's and baby girls' embroidered, appliqué and custom-stitched outfits. Order on WhatsApp 0331 3243523.">
+<meta name="theme-color" content="#5B1A4A">
+<meta property="og:title" content="Naqsh Zarwan Online Boutique">
+<meta property="og:description" content="Your Choice, Our Creativity. Women &amp; baby girls' collections and custom stitching.">
+<meta property="og:image" content="https://nasqshzarwan.vercel.app/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://nasqshzarwan.vercel.app/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://nasqshzarwan.vercel.app/">
+<link rel="icon" href="images/icon.png">
+<link rel="preload" as="image" href="images/full/w-lilac-bridal.webp" fetchpriority="high">
+<link rel="preload" as="image" href="images/logo.webp">
+<link rel="apple-touch-icon" href="images/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap">
+<style>
+:root{--plum:#5B1A4A;--plum-d:#3E0F33;--em:#0E5A4E;--em-d:#0B3D36;--rose:#C93D66;--rose-t:#B0325B;--gold:#E9C46A;--gold-t:#F3D58C;--brown:#7A5418;--ink:#2B1A26;--muted:#6B5A66;--wa:#128C7E}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:#F6F1F4;font-family:'Jost',system-ui,sans-serif;color:var(--ink);-webkit-tap-highlight-color:transparent}
+a{color:var(--plum)}
+button{font-family:inherit}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.wrap{max-width:440px;margin:0 auto;background:#fff;min-height:100vh;display:flex;flex-direction:column;position:relative;box-shadow:0 0 40px rgba(91,26,74,.08)}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes sheet{from{transform:translateY(100%)}to{transform:none}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(233,196,106,.6)}50%{box-shadow:0 0 0 9px rgba(233,196,106,0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.in{animation:up .7s cubic-bezier(.2,.7,.2,1) both}
+.tap{transition:transform .18s ease,box-shadow .25s}.tap:active{transform:scale(.96)}
+.card{transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 28px rgba(91,26,74,.16)}
+.row{display:flex;gap:14px;overflow-x:auto;scroll-behavior:smooth;overscroll-behavior-x:contain;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory}.row::-webkit-scrollbar{display:none}
+.rev{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.rev.shown{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.in,.glow,.ring{animation:none!important}.rev{opacity:1;transform:none;transition:none}}
+/* hero */
+.hero{position:relative;height:270px;background:var(--plum-d);overflow:hidden}
+.hero img.slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 15%;opacity:0;transition:opacity 1s}
+.hero img.slide.on{opacity:.85}
+.hero .shade{position:absolute;left:0;right:0;bottom:0;height:60%;background:linear-gradient(180deg,rgba(62,15,51,0),rgba(62,15,51,.85))}
+.topbar{position:absolute;top:16px;left:20px;right:16px;display:flex;justify-content:space-between;align-items:center}
+.pill-dark{font-size:11px;letter-spacing:4px;color:#fff;background:rgba(62,15,51,.55);padding:6px 10px;border-radius:999px}
+.icon-btn{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+.dots{position:absolute;bottom:86px;left:0;right:0;display:flex;justify-content:center;gap:6px}
+.dots button{height:6px;width:6px;border-radius:3px;border:0;padding:0;background:var(--gold);opacity:.5;cursor:pointer;transition:width .3s,opacity .3s}
+.dots button.on{width:22px;opacity:1}
+.brand{display:flex;flex-direction:column;align-items:center;text-align:center;margin-top:-76px;padding:0 24px;position:relative}
+.logo-wrap{position:relative;width:148px;height:148px;display:flex;align-items:center;justify-content:center}
+.ring{position:absolute;inset:0;border-radius:50%;border:2px dashed var(--gold);animation:spin 24s linear infinite}
+.logo{width:132px;height:132px;border-radius:50%;background:var(--plum-d);box-shadow:0 8px 24px rgba(62,15,51,.35);display:flex;align-items:center;justify-content:center}
+.logo img{width:118px;height:118px;display:block}
+.tagline{font-style:italic;font-size:26px;color:var(--plum);margin-top:10px}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:10px}
+.chips span{font-size:12px;padding:6px 12px;border-radius:999px}
+/* quick actions */
+.quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:20px 16px 4px}
+.quick a,.quick button{text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--ink);font-size:12px;border:0;background:none;padding:0;cursor:pointer}
+.quick .ic{width:56px;height:56px;border-radius:18px;display:flex;align-items:center;justify-content:center}
+/* nav */
+.secnav{position:sticky;top:0;z-index:10;display:flex;gap:8px;padding:12px 16px;margin-top:14px;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid #F1E6EC;scroll-snap-type:none}
+.secnav a{flex:none;text-decoration:none;font-size:14px;padding:9px 16px;border-radius:999px}
+.banner{margin:16px 16px 0;text-decoration:none;background:var(--plum);color:#fff;border-radius:18px;padding:16px;display:flex;align-items:center;gap:14px;box-shadow:0 10px 24px rgba(91,26,74,.25)}
+.banner .new{flex:none;background:var(--gold);color:var(--plum-d);font-weight:500;font-size:12px;letter-spacing:1px;border-radius:999px;padding:6px 10px;animation:glow 2s infinite}
+/* sections */
+.sec{padding:26px 0 22px}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:0 20px 14px}
+.kicker{font-size:11px;letter-spacing:4px}
+.sec h2{margin:4px 0 0;font-weight:600;font-size:34px;line-height:1.05}
+.swipe-hint{flex:none;font-size:12px;letter-spacing:2px}
+.row.cards{padding:4px 20px 14px}
+.pcard{flex:0 0 210px;scroll-snap-align:start;cursor:pointer;text-align:left;padding:0;background:#fff;border:0;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.pcard img{width:210px;height:275px;object-fit:cover;display:block;background:#F3ECEF}
+.badge{position:absolute;top:12px;left:12px;color:var(--gold-t);font-size:11px;letter-spacing:1px;padding:5px 9px;border-radius:999px}
+.pcard .txt{padding:12px 14px 14px;display:flex;flex-direction:column;gap:4px}
+.pcard .nm{font-size:14px;font-weight:500;color:var(--ink);line-height:1.25}
+.pcard .sb{font-size:12px}
+.feats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:2px 20px 0}
+.feats div{background:#fff;border-radius:12px;padding:10px 12px;font-size:13px}
+/* grid */
+.filters{display:flex;gap:8px;padding:0 20px 14px;scroll-snap-type:none}
+.filters button,.opt{flex:none;cursor:pointer;font-size:14px;padding:10px 18px;min-height:44px;border-radius:999px;border:1px solid var(--plum);background:#fff;color:var(--plum)}
+.filters button.on{background:var(--plum);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 16px}
+.gcard{cursor:pointer;text-align:left;padding:0;background:#fff;border:1px solid #F1E6EC;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.gcard img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#F3ECEF}
+.gcard .newtag{position:absolute;top:10px;left:10px;background:var(--rose);color:#fff;font-size:11px;font-weight:500;letter-spacing:1px;padding:4px 8px;border-radius:999px}
+.gcard .txt{padding:10px 12px 12px;display:flex;flex-direction:column;gap:3px}
+.more{width:100%;cursor:pointer;font-size:15px;min-height:50px;border-radius:14px;border:0;background:#F1E9F6;color:var(--plum);font-weight:500}
+/* custom */
+.custom{margin:24px 16px 0;background:var(--em);color:#fff;border-radius:22px;padding:24px 20px;display:flex;flex-direction:column;gap:16px;box-shadow:0 12px 28px rgba(14,90,78,.28)}
+.custom .lbl{font-size:13px;color:var(--gold)}
+.custom .opts{display:flex;flex-wrap:wrap;gap:8px}
+.custom .opt{border-color:var(--gold);background:transparent;color:#fff;padding:10px 16px}
+.custom .opt.on{background:var(--gold);color:var(--em-d)}
+.btn-gold{text-decoration:none;text-align:center;background:var(--gold);color:var(--em-d);font-weight:500;font-size:15px;padding:15px;border-radius:14px}
+/* social */
+.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.social{text-decoration:none;display:flex;flex-direction:column;gap:10px;padding:16px;border-radius:18px}
+.social b{display:block;font-size:15px;font-weight:500}
+.social span{display:block;font-size:13px}
+.store-share{margin:16px 16px 0;padding:24px 20px;border-radius:22px;background:#5B1A4A;color:#fff;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;box-shadow:0 12px 28px rgba(91,26,74,.25)}
+.qr-frame{background:#fff;padding:12px;border-radius:18px;border:3px solid #E9C46A}.qr-frame img{display:block;width:200px;height:200px}
+.share-btn{font-family:inherit;cursor:pointer;min-height:48px;border-radius:14px;border:1px solid #E9C46A;background:transparent;color:#fff;font-size:15px}
+.share-btn:first-child{background:#E9C46A;color:#3E0F33;border:0;font-weight:500}
+.visit{display:flex;align-items:center;gap:16px;margin:16px 16px 20px;padding:16px;background:#FFF8EC;border:1px solid #F3E2BF;border-radius:18px}
+.visit img{width:100px;height:100px;display:block;flex:none;border-radius:8px}
+footer{text-align:center;padding:0 20px 96px;display:flex;flex-direction:column;gap:4px;align-items:center}
+.sticky-cta{position:sticky;bottom:0;z-index:10;margin-top:auto;display:grid;grid-template-columns:1fr 2fr;gap:10px;padding:10px 14px calc(14px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-top:1px solid #F1E6EC}
+.btn-call{text-decoration:none;display:flex;align-items:center;justify-content:center;border:1.5px solid var(--plum);color:var(--plum);border-radius:14px;font-size:15px;font-weight:500;min-height:50px}
+.btn-wa{text-decoration:none;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--wa);color:#fff;border-radius:14px;font-size:15px;font-weight:500;min-height:50px;box-shadow:0 8px 18px rgba(18,140,126,.3)}
+/* sheet */
+.overlay{position:fixed;inset:0;z-index:30;display:none;justify-content:center;align-items:flex-end}
+.overlay.open{display:flex}
+.overlay .bg{position:absolute;inset:0;border:0;padding:0;background:rgba(43,10,36,.6);cursor:pointer}
+.sheet{position:relative;width:100%;max-width:440px;background:#fff;border-radius:24px 24px 0 0;padding:14px 20px calc(22px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:12px;animation:sheet .35s cubic-bezier(.2,.7,.2,1) both;max-height:92vh;overflow-y:auto;overscroll-behavior:contain}
+.sheet .pic{position:relative;background:#FBF4F7;border-radius:16px;overflow:hidden}
+.sheet .pic img{width:100%;height:340px;max-height:44vh;object-fit:contain;display:block}
+.sheet .x{position:absolute;top:8px;right:8px}
+.sheet .opts{display:flex;flex-wrap:wrap;gap:8px}
+.sheet .opt{font-size:13px;min-height:40px;padding:0 12px;border-radius:12px}
+.sheet .opt.on{background:var(--plum);color:#fff}
+.sw{width:18px;height:18px;border-radius:50%;border:1px solid rgba(43,26,38,.25);display:inline-block;vertical-align:middle;margin-right:6px}
+.small-label{font-size:12px;color:var(--brown);letter-spacing:1px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="hero" id="top">
+  <div id="slides"></div>
+  <div class="shade"></div>
+  <div class="topbar">
+    <span class="pill-dark">ONLINE BOUTIQUE</span>
+    <button class="icon-btn tap" id="shareBtn" type="button" aria-label="Share this card"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B1A4A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+  </div>
+  <div class="dots" id="dots"></div>
+</div>
+
+<div class="brand in">
+  <div class="logo-wrap"><div class="ring"></div><div class="logo"><img src="images/logo.webp" width="118" height="118" alt="Naqsh Zarwan logo" fetchpriority="high"></div></div>
+  <h1 class="serif tagline" style="margin:10px 0 0;font-weight:500">Your Choice, Our Creativity</h1>
+  <div class="chips">
+    <span style="background:#FDE7EE;color:#8E1F4A">Women</span>
+    <span style="background:#E2F3EC;color:#0B4F44">Baby Girls</span>
+    <span style="background:#FFF2D6;color:#7A5418">Custom Stitching</span>
+  </div>
+</div>
+
+<div class="quick in" style="animation-delay:.1s">
+  <a href="tel:+923313243523" class="tap"><span class="ic" style="background:#5B1A4A;box-shadow:0 6px 14px rgba(91,26,74,.3)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span>Call</a>
+  <a href="https://wa.me/923313243523" class="tap"><span class="ic" style="background:#25D366;box-shadow:0 6px 14px rgba(37,211,102,.35)"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round" d="M3.6 20.4l1.2-4.1A8.6 8.6 0 1 1 8 19.4z"/><path fill="#fff" d="M9.2 7.6c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.1.3 0 .5.6 1 1.4 1.8 2.4 2.3.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .5-.2 1.2-.8 1.6-.6.4-1.5.5-2.6.1-2-.7-3.7-2.4-4.5-4.3-.4-1-.4-2.1.5-3.2z"/></svg></span>WhatsApp</a>
+  <a href="https://www.google.com/maps?q=24.812874,67.4473773&amp;z=17&amp;hl=en" class="tap"><span class="ic" style="background:#C93D66;box-shadow:0 6px 14px rgba(201,61,102,.32)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>Location</a>
+  <button type="button" class="tap" id="saveBtn"><span class="ic" style="background:#0E5A4E;box-shadow:0 6px 14px rgba(14,90,78,.3)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="8" r="4"/><path d="M3 20c.8-3.5 3.6-5.5 7-5.5"/><path d="M18 14v6M15 17h6"/></svg></span><span id="saveLabel">Save</span></button>
+</div>
+
+<nav class="secnav row" aria-label="Sections">
+  <a href="#women" style="background:#FDE7EE;color:#8E1F4A">Women</a>
+  <a href="#kids" style="background:#E2F3EC;color:#0B4F44">Kids</a>
+  <a href="#catalogue" style="background:#F1E9F6;color:#5B1A4A">All Designs</a>
+  <a href="#custom" style="background:#FFF2D6;color:#7A5418">Custom</a>
+  <a href="#contact" style="background:#EAF1FD;color:#1D4E9E">Follow</a>
+  <a href="#shareTitle" style="background:#5B1A4A;color:#fff">Share</a>
+</nav>
+
+<a href="#women" class="banner tap rev">
+  <span class="new glow">NEW</span>
+  <span style="flex:1;min-width:0;font-size:14px;line-height:1.4">New Women’s Collection: <span style="color:#F3D58C">bridal, festive &amp; everyday</span></span>
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E9C46A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+</a>
+
+<section id="women" class="sec" style="margin-top:22px;background:#FDF0F4">
+  <div class="sec-head rev">
+    <div><div class="kicker" style="color:#B0325B">FOR HER · BRIDAL · FESTIVE</div><h2 class="serif" style="color:#5B1A4A">Women’s Collection</h2></div>
+    <span class="swipe-hint" style="color:#B0325B">SWIPE →</span>
+  </div>
+  <div class="row cards" id="womenRow"></div>
+  <div class="feats rev" style="color:#5B1A4A">
+    <div>✦ Premium soft fabric</div><div>✦ Elegant embroidery</div><div>✦ Appliqué &amp; mirror work</div><div>✦ Stitched to your size</div>
+  </div>
+</section>
+
+<section id="kids" class="sec" style="background:#ECF6F1">
+  <div class="sec-head rev">
+    <div><div class="kicker" style="color:#0E5A4E">FOR BABY GIRLS · SIZES 24–34</div><h2 class="serif" style="color:#0B3D36">Kids Collection</h2></div>
+    <span class="swipe-hint" style="color:#0E5A4E">SWIPE →</span>
+  </div>
+  <div class="row cards" id="kidsRow"></div>
+  <div class="feats rev" style="color:#0B3D36">
+    <div>✦ Branded cotton &amp; lawn</div><div>✦ Hand embroidery</div><div>✦ Appliqué &amp; lace work</div><div>✦ Stitched to your size</div>
+  </div>
+</section>
+
+<section id="catalogue" style="padding:28px 0 8px">
+  <div class="rev" style="padding:0 20px 12px">
+    <div class="kicker" style="color:#7A5418">BROWSE EVERYTHING</div>
+    <h2 class="serif" style="margin:4px 0 0;font-weight:600;font-size:32px;color:#5B1A4A">All Designs</h2>
+    <div style="font-size:13px;color:#6B5A66">Tap a dress to pick colour &amp; size, then order on WhatsApp</div>
+  </div>
+  <div class="row filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+  <div style="padding:14px 16px 0" id="moreWrap"><button type="button" class="more tap" id="moreBtn"></button></div>
+</section>
+
+<section id="custom" class="custom rev">
+  <div>
+    <div class="kicker" style="color:#E9C46A">CUSTOMIZED STITCHING</div>
+    <h2 class="serif" style="margin:4px 0 0;font-weight:600;font-size:30px">Design Your Own Outfit</h2>
+    <div style="font-size:13px;color:#D5ECE4;line-height:1.5">Choose your fabric, design and style. Pick below and send it to us.</div>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:8px"><div class="lbl">Made for</div><div class="opts" id="forOpts"></div></div>
+  <div style="display:flex;flex-direction:column;gap:8px"><div class="lbl">Occasion</div><div class="opts" id="occOpts"></div></div>
+  <a class="btn-gold tap" id="customBtn" href="#">Send my design request on WhatsApp</a>
+</section>
+
+<section id="contact" style="padding:28px 16px 8px">
+  <div class="rev" style="padding:0 4px 12px">
+    <div class="kicker" style="color:#7A5418">STAY CONNECTED</div>
+    <h2 class="serif" style="margin:4px 0 0;font-weight:600;font-size:30px;color:#5B1A4A">Follow for new arrivals</h2>
+  </div>
+  <div class="socials">
+    <a href="https://wa.me/923313243523" class="social tap card rev" style="background:#E9FBF0;border:1px solid #C6F0D6">
+      <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#25D366"/><path fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round" d="M12.5 35.5l2-6.4A12.6 12.6 0 1 1 19 33.6z"/><path fill="#fff" d="M19.6 17.4c.3-.6.6-.6 1-.6h.8c.3 0 .6.1.8.6l1 2.5c.1.3 0 .6-.2.9l-.7.9c-.2.2-.2.5 0 .7.9 1.5 2.1 2.6 3.6 3.4.3.1.5.1.7-.1l.9-1c.3-.3.6-.3.9-.2l2.4 1.2c.3.1.4.4.4.7 0 .8-.3 1.7-1.2 2.3-.9.6-2.2.7-3.8.2-3-1-5.4-3.5-6.6-6.3-.6-1.5-.6-3.1.6-4.7z"/></svg>
+      <span><b style="color:#0B4F2C">WhatsApp</b><span style="color:#2D6A47">0331 3243523</span></span>
+    </a>
+    <a href="https://www.instagram.com/naqsh_zarwan" class="social tap card rev" style="background:#FDEEF4;border:1px solid #F8D3E2">
+      <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".3" stop-color="#FA7E1E"/><stop offset=".6" stop-color="#D62976"/><stop offset=".85" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><rect width="48" height="48" rx="13" fill="url(#ig)"/><rect x="11" y="11" width="26" height="26" rx="8" fill="none" stroke="#fff" stroke-width="3"/><circle cx="24" cy="24" r="6.3" fill="none" stroke="#fff" stroke-width="3"/><circle cx="31.5" cy="16.5" r="1.9" fill="#fff"/></svg>
+      <span><b style="color:#8E1F4A">Instagram</b><span style="color:#A4386B">@naqsh_zarwan</span></span>
+    </a>
+    <a href="https://www.tiktok.com/@naqsh_zarwan1" class="social tap card rev" style="background:#F2F2F4;border:1px solid #E1E1E6">
+      <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#111"/><g fill="none" stroke-width="3.4" stroke-linecap="round"><path stroke="#25F4EE" d="M25.6 12.5v17.2a5.2 5.2 0 1 1-5.2-5.2" transform="translate(-1.3 -1.1)"/><path stroke="#FE2C55" d="M25.6 12.5v17.2a5.2 5.2 0 1 1-5.2-5.2" transform="translate(1.3 1.1)"/><path stroke="#fff" d="M25.6 12.5v17.2a5.2 5.2 0 1 1-5.2-5.2"/><path stroke="#25F4EE" d="M25.6 12.5c.6 3.8 3.1 6.2 7 6.5" transform="translate(-1.3 -1.1)"/><path stroke="#FE2C55" d="M25.6 12.5c.6 3.8 3.1 6.2 7 6.5" transform="translate(1.3 1.1)"/><path stroke="#fff" d="M25.6 12.5c.6 3.8 3.1 6.2 7 6.5"/></g></svg>
+      <span><b style="color:#111">TikTok</b><span style="color:#4A4A55">@naqsh_zarwan1</span></span>
+    </a>
+    <a href="https://www.facebook.com/naqshzaerwan" class="social tap card rev" style="background:#EAF1FD;border:1px solid #D2E1FA">
+      <svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#1877F2"/><path fill="#fff" d="M26.6 48V31.2h5.2l.8-6.1h-6v-3.9c0-1.8.5-3 3-3h3.2v-5.4c-.6-.1-2.5-.2-4.6-.2-4.6 0-7.7 2.8-7.7 7.9v4.6h-5.2v6.1h5.2V48z"/></svg>
+      <span><b style="color:#1D4E9E">Facebook</b><span style="color:#3A63A8">naqshzaerwan</span></span>
+    </a>
+  </div>
+</section>
+
+<section class="store-share rev" aria-labelledby="shareTitle">
+  <div class="kicker" style="color:#E9C46A">OUR ONLINE STORE</div>
+  <h2 id="shareTitle" class="serif" style="margin:4px 0 6px;font-weight:600;font-size:28px">Scan &amp; share our store</h2>
+  <div class="qr-frame"><img loading="lazy" decoding="async" width="200" height="200" src="images/store-qr.png" alt="QR code that opens the Naqsh Zarwan online store"></div>
+  <div style="font-size:14px;color:#F3D58C;letter-spacing:.5px">nasqshzarwan.vercel.app</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;width:100%">
+    <button type="button" class="tap share-btn" id="shareStore">Share link</button>
+    <a class="tap share-btn" style="text-decoration:none;display:flex;align-items:center;justify-content:center" href="https://wa.me/?text=Naqsh%20Zarwan%20Online%20Boutique%20%E2%80%93%20women%20%26%20baby%20girls%20collection%3A%20https%3A%2F%2Fnasqshzarwan.vercel.app%2F">Send on WhatsApp</a>
+  </div>
+  <div id="copied" role="status" style="font-size:13px;color:#F3D58C;min-height:18px"></div>
+</section>
+
+<div class="visit rev">
+  <img loading="lazy" decoding="async" width="100" height="100" src="images/qr-location.png" alt="QR code for the shop location on Google Maps">
+  <div style="display:flex;flex-direction:column;gap:6px">
+    <div style="font-size:16px;font-weight:500;color:#5B1A4A">Visit our boutique</div>
+    <div style="font-size:13px;color:#6B5A66;line-height:1.5">Scan or tap for directions.</div>
+    <a href="https://www.google.com/maps?q=24.812874,67.4473773&amp;z=17&amp;hl=en" style="font-size:14px;font-weight:500;color:#C93D66">Open in Google Maps →</a>
+  </div>
+</div>
+
+<footer>
+  <div class="serif" style="font-style:italic;font-size:18px;color:#5B1A4A">Grace in every stitch</div>
+  <a href="#top" style="font-size:13px;color:#7A5418">Back to top ↑</a>
+  <div style="font-size:12px;color:#6B5A66">© 2026 Naqsh Zarwan Online Boutique</div>
+</footer>
+
+<div class="sticky-cta">
+  <a href="tel:+923313243523" class="btn-call tap">Call</a>
+  <a href="https://wa.me/923313243523" class="btn-wa tap"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" d="M3.6 20.4l1.2-4.1A8.6 8.6 0 1 1 8 19.4z"/><path fill="#fff" d="M9.2 7.6c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.1.3 0 .5.6 1 1.4 1.8 2.4 2.3.2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.3.3.3.5 0 .5-.2 1.2-.8 1.6-.6.4-1.5.5-2.6.1-2-.7-3.7-2.4-4.5-4.3-.4-1-.4-2.1.5-3.2z"/></svg>Order on WhatsApp</a>
+</div>
+
+</div>
+
+<div class="overlay" id="overlay" aria-hidden="true">
+  <button class="bg" type="button" aria-label="Close" data-close></button>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sName">
+    <div style="display:flex;justify-content:center"><div style="width:44px;height:5px;border-radius:3px;background:#E6D5DE"></div></div>
+    <div class="pic"><img id="sImg" src="" alt="" decoding="async"><button type="button" class="icon-btn x" aria-label="Close" data-close><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5B1A4A" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
+      <div class="serif" id="sName" style="font-weight:600;font-size:25px;line-height:1.1;color:#5B1A4A"></div>
+      <div id="sCat" style="flex:none;font-size:12px;letter-spacing:1px;color:#B0325B"></div>
+    </div>
+    <div id="sNote" style="font-size:13px;color:#6B5A66;line-height:1.5"></div>
+    <div id="colorBlock" style="display:flex;flex-direction:column;gap:8px"><div class="small-label">COLOUR</div><div class="opts" id="colorOpts"></div></div>
+    <div class="small-label">SELECT SIZE</div>
+    <div class="opts" id="sizeOpts"></div>
+    <a class="btn-wa tap" id="orderBtn" href="#" style="font-size:16px;min-height:54px">Order now on WhatsApp</a>
+  </div>
+</div>
+
+<script>
+(function(){
+  var WA='https://wa.me/923313243523?text=';
+  var I=function(n){return 'images/'+n;};
+  var womenSizes=['S','M','L','XL','Custom'], kidSizes=['24','26','28','30','32','34','Custom'];
+  var SW={Pink:'#F2B8C6',Lavender:'#C9B3E0','Mint Green':'#BFE0C8',Yellow:'#F3E39A',Peach:'#F5C2A6','Sky Blue':'#B7D3EE','Off White':'#F4EFE6',Grey:'#A9AAAE',Green:'#B9D3B5'};
+  var P=[
+    {id:'w4',cat:'Women',isNew:1,badge:'BRIDAL',name:'Lilac Bridal Look',note:'Signature Collection. Lilac shirt and sharara with a cream net dupatta in lilac appliqué.',img:'w-lilac-bridal.jpg',pos:'55% 0%'},
+    {id:'w2',cat:'Women',isNew:1,badge:'PREMIUM',name:'Appliqué Koti 3-Piece',note:'Premium appliqué koti in ivory with magenta and mustard work, matching trouser and net dupatta.',img:'w-applique-koti.jpg',pos:'68% 40%'},
+    {id:'w5',cat:'Women',isNew:1,badge:'FESTIVE',name:'Bottle Green Mirror-Work Suit',note:'Embroidered neckline and all-over motifs with mirror work, plain trouser and embroidered chiffon dupatta.',img:'w-green-mirror.jpg',pos:'40% 0%'},
+    {id:'w3',cat:'Women',isNew:1,name:'Black Embroidered Suit',note:'Elegance in every stitch: white embroidery on sleeves, trouser border and dupatta motifs.',img:'w-black-embroidered.jpg',pos:'40% 0%'},
+    {id:'w1',cat:'Women',isNew:1,name:'Emerald Suit & Printed Shalwar',note:'Bottle green shirt, embroidered chiffon dupatta and printed shalwar.',img:'w-emerald-printed.jpg',full:'w-emerald-printed-full.jpg'},
+    {id:'w6',cat:'Women',isNew:1,name:'Grey & Rose Embroidered Suit',note:'Premium soft fabric with rose vine embroidery, pink trouser and bordered dupatta.',img:'w-grey-rose.jpg',full:'w-grey-rose-full.jpg'},
+    {id:'w7',cat:'Women',isNew:1,name:'Lilac Suit & Purple Dupatta',note:'Lilac shirt with purple embroidery on neckline, sleeves and hem, with a scalloped purple dupatta.',img:'w-lilac-purple.jpg',full:'w-lilac-purple-full.jpg'},
+    {id:'w8',cat:'Women',isNew:1,name:'Teal Appliqué Palazzo Suit',note:'Teal shirt (length 38") with white appliqué, palazzo and embroidered white dupatta.',img:'w-teal-palazzo.jpg',pos:'55% 0%'},
+    {id:'w9',cat:'Women',isNew:1,name:'Ivory Print & Magenta Dupatta',note:'Ivory leaf-print shirt with embroidered neckline and a magenta dupatta.',img:'w-ivory-magenta.jpg',full:'w-ivory-magenta-full.jpg'},
+    {id:'rw',cat:'Women',name:'Red Embroidered Suit',note:'Red printed shirt with white thread embroidery and a red-bordered white dupatta.',img:'w-red-embroidered.jpg',pos:'55% 0%'},
+    {id:'tl',cat:'Women',name:'Teal Appliqué Suit',note:'Teal shirt and trouser with ivory appliqué motifs and a net dupatta.',img:'w-teal-applique.jpg'},
+    {id:'bp',cat:'Women',name:'Block Print & Appliqué',note:'Block print with appliqué work. Stitched to your size.',img:'w-block-print.jpg'},
+    {id:'he',cat:'Women',name:'Hand Embroidery Suit',note:'Hand-embroidered suit with matching dupatta.',img:'w-hand-embroidery.jpg'},
+    {id:'em',cat:'Women',name:'Embroidery Collection',note:'Embroidered suit, stitched to your size.',img:'w-embroidery.jpg'},
+    {id:'k11',cat:'Kids',isNew:1,name:'Beige Embroidered Suit',note:'Skin shirt in soft fabric with colourful embroidery, black embroidered shalwar and soft chiffon / mul dupatta.',img:'k-beige-embroidered.jpg',full:'k-beige-embroidered-full.jpg'},
+    {id:'k1',cat:'Kids',name:'Mustard Lace & Appliqué Suit',note:'Branded cotton with lace detailing, handmade appliqué and lace work, belted shalwar and buttoned shirt.',img:'k-mustard-lace.jpg'},
+    {id:'k2',cat:'Kids',badge:'FESTIVE',name:'Pink Angrakha & Sharara',note:'Angrakha-style frock with gold embroidery, tassel ties and a matching sharara.',img:'k-pink-angrakha.jpg'},
+    {id:'k3',cat:'Kids',badge:'7 COLOURS',name:'Blush Hand-Embroidered Suit',note:'Hand embroidery on neckline, sleeves and hem, with a green-bordered dupatta.',colors:['Pink','Lavender','Mint Green','Yellow','Peach','Sky Blue','Off White'],img:'k-blush-embroidered.jpg',full:'k-blush-embroidered-full.jpg'},
+    {id:'k4',cat:'Kids',badge:'4 COLOURS',name:'Grey Hand-Embroidered Suit',note:'Premium lawn / cotton blend. Hand embroidery, fine finish, soft and breathable.',colors:['Grey','Pink','Green','Off White'],img:'k-grey-embroidered.jpg',full:'k-grey-embroidered-full.jpg'},
+    {id:'k5',cat:'Kids',name:'Lavender Suit & Mint Dupatta',note:'Lavender shirt and trouser with floral embroidery and a mint dupatta.',img:'k-lavender-mint.jpg'},
+    {id:'k6',cat:'Kids',badge:'PARTY',name:'Black Appliqué Jacket Suit',note:'Black suit with an open jacket, ivory appliqué border and leaf motifs.',img:'k-black-jacket.jpg',full:'k-black-jacket-full.jpg'},
+    {id:'k7',cat:'Kids',name:'Emerald Border Suit',note:'Emerald green suit with embroidered border panels on shirt, sleeves and trouser.',img:'k-emerald-border.jpg',pos:'50% 0%'},
+    {id:'k8',cat:'Kids',name:'Black & Print Shalwar Suit',note:'Black shirt with pearl-tassel sleeves and a white printed shalwar.',img:'k-black-print-shalwar.jpg'},
+    {id:'k9',cat:'Kids',name:'Black Appliqué Shalwar Suit',note:'Black shirt with gold-edged dupatta and bold appliqué shalwar.',img:'k-black-applique-shalwar.jpg'},
+    {id:'k10',cat:'Kids',name:'Peach Embroidered Suit',note:'Peach embroidered shirt with scalloped hem, cream embroidered shalwar and dupatta.',img:'k-peach-embroidered.jpg'},
+    {id:'kh',cat:'Kids',badge:'WINTER',name:'Khaddar Collection',note:'Warm khaddar print. Size 34.',sizes:['34'],img:'k-khaddar.jpg'},
+    {id:'kw',cat:'Kids',badge:'WINTER',name:'Kids Winter Collection',note:'Winter dresses for baby girls. Sizes 24 to 34.',img:'k-winter.jpg'}
+  ].map(function(p){
+    p.badge=p.badge||'NEW'; p.pos=p.pos||'center top'; var b=function(n){return n.replace(/\.\w+$/,'');}; p.full='images/full/'+b(p.full||p.img)+'.webp'; p.img='images/thumb/'+b(p.img)+'.webp';
+    p.sizes=p.sizes||(p.cat==='Kids'?kidSizes:womenSizes);
+    p.tag=p.colors?p.colors.length+' colours · tap to order':'Tap to order';
+    p.badgeBg=p.cat==='Kids'?'#0E5A4E':'#5B1A4A';
+    return p;
+  });
+  var byId={}; P.forEach(function(p){byId[p.id]=p;});
+  function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+
+  // hero slideshow
+  var slides=['w4','k2','w5','k1'].map(function(id){return byId[id].full;});
+  var sEl=document.getElementById('slides'), dEl=document.getElementById('dots'), cur=0, timer;
+  sEl.innerHTML=slides.map(function(src,i){return i?'<img class="slide" data-src="'+src+'" alt="" decoding="async">':'<img class="slide on" src="'+src+'" alt="" fetchpriority="high" decoding="async">';}).join('');
+  function loadRest(){[].forEach.call(sEl.querySelectorAll('img[data-src]'),function(im){im.src=im.getAttribute('data-src');im.removeAttribute('data-src');});}
+  if(document.readyState==='complete')setTimeout(loadRest,300);else window.addEventListener('load',function(){setTimeout(loadRest,300);});
+  dEl.innerHTML=slides.map(function(_,i){return '<button type="button" aria-label="Show photo '+(i+1)+'" class="'+(i?'':'on')+'"></button>';}).join('');
+  function go(i){cur=i;[].forEach.call(sEl.children,function(e,j){e.classList.toggle('on',j===i);});[].forEach.call(dEl.children,function(e,j){e.classList.toggle('on',j===i);});}
+  [].forEach.call(dEl.children,function(b,i){b.onclick=function(){go(i);restart();};});
+  function restart(){clearInterval(timer);timer=setInterval(function(){go((cur+1)%slides.length);},3500);}
+  restart();
+
+  // swipe rows
+  function cardHTML(p){return '<button type="button" class="pcard tap card" data-id="'+p.id+'" style="box-shadow:0 6px 18px '+(p.cat==='Kids'?'rgba(14,90,78,.12)':'rgba(91,26,74,.1)')+'"><img loading="lazy" decoding="async" width="210" height="275" src="'+p.img+'" alt="'+esc(p.name)+'" style="object-position:'+p.pos+'"><span class="badge" style="background:'+p.badgeBg+'">'+esc(p.badge)+'</span><span class="txt"><span class="nm">'+esc(p.name)+'</span><span class="sb" style="color:'+(p.cat==='Kids'?'#0E5A4E':'#B0325B')+'">'+p.tag+'</span></span></button>';}
+  document.getElementById('womenRow').innerHTML=P.filter(function(p){return p.cat==='Women';}).map(cardHTML).join('');
+  document.getElementById('kidsRow').innerHTML=P.filter(function(p){return p.cat==='Kids';}).map(cardHTML).join('');
+
+  // catalogue grid
+  var filter='All', showAll=false, LIMIT=6;
+  var fEl=document.getElementById('filters'), gEl=document.getElementById('grid'), moreWrap=document.getElementById('moreWrap'), moreBtn=document.getElementById('moreBtn');
+  function renderGrid(){
+    fEl.innerHTML=['All','Women','Kids','New'].map(function(f){return '<button type="button" class="tap'+(f===filter?' on':'')+'" data-f="'+f+'">'+f+'</button>';}).join('');
+    var m=P.filter(function(p){return filter==='All'||(filter==='New'?p.isNew:p.cat===filter);});
+    var list=showAll?m:m.slice(0,LIMIT);
+    gEl.innerHTML=list.map(function(p){return '<button type="button" class="gcard tap card" data-id="'+p.id+'"><img loading="lazy" decoding="async" width="210" height="275" src="'+p.img+'" alt="'+esc(p.name)+'" style="object-position:'+p.pos+'">'+(p.isNew?'<span class="newtag">NEW</span>':'')+'<span class="txt"><span style="font-size:14px;font-weight:500;line-height:1.25">'+esc(p.name)+'</span><span style="font-size:12px;color:'+p.badgeBg+'">'+p.cat+' · '+p.tag+'</span></span></button>';}).join('');
+    moreWrap.style.display=(!showAll&&m.length>LIMIT)?'':'none';
+    moreBtn.textContent='Show all '+m.length+' designs ↓';
+  }
+  fEl.addEventListener('click',function(e){var b=e.target.closest('[data-f]');if(!b)return;filter=b.getAttribute('data-f');showAll=false;renderGrid();});
+  moreBtn.onclick=function(){showAll=true;renderGrid();};
+  renderGrid();
+
+  // product sheet
+  var ov=document.getElementById('overlay'), sel=null, size=null, color=null;
+  function renderSheet(){
+    document.getElementById('sImg').src=sel.full; document.getElementById('sImg').alt=sel.name;
+    document.getElementById('sName').textContent=sel.name; document.getElementById('sCat').textContent=sel.cat.toUpperCase();
+    document.getElementById('sNote').textContent=sel.note;
+    var cb=document.getElementById('colorBlock');
+    if(sel.colors){cb.style.display='';document.getElementById('colorOpts').innerHTML=sel.colors.map(function(c){return '<button type="button" class="opt tap'+(c===color?' on':'')+'" data-c="'+esc(c)+'"><span class="sw" style="background:'+(SW[c]||'#ddd')+'"></span>'+esc(c)+'</button>';}).join('');}
+    else cb.style.display='none';
+    document.getElementById('sizeOpts').innerHTML=sel.sizes.map(function(z){return '<button type="button" class="opt tap'+(z===size?' on':'')+'" data-z="'+z+'" style="min-width:48px;min-height:44px">'+z+'</button>';}).join('');
+    var msg='Assalam o Alaikum! I want to order: '+sel.name+' ('+sel.cat+')'+(color?', colour '+color:'')+(size?', size '+size:'')+'. Please share the details.';
+    var ob=document.getElementById('orderBtn'); ob.href=WA+encodeURIComponent(msg); ob.textContent='Order '+(size?'size '+size:'now')+' on WhatsApp';
+  }
+  function open(id){sel=byId[id];size=sel.sizes.length===1?sel.sizes[0]:null;color=sel.colors?sel.colors[0]:null;renderSheet();ov.classList.add('open');ov.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}
+  function close(){ov.classList.remove('open');ov.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+  document.addEventListener('click',function(e){var c=e.target.closest('[data-id]');if(c&&!ov.contains(c)){open(c.getAttribute('data-id'));}});
+  ov.addEventListener('click',function(e){
+    if(e.target.closest('[data-close]')){close();return;}
+    var z=e.target.closest('[data-z]'); if(z){size=z.getAttribute('data-z');renderSheet();return;}
+    var c=e.target.closest('[data-c]'); if(c){color=c.getAttribute('data-c');renderSheet();}
+  });
+  var pre={};function warm(e){var c=e.target.closest&&e.target.closest('[data-id]');if(!c)return;var id=c.getAttribute('data-id');if(pre[id])return;pre[id]=1;var im=new Image();im.src=byId[id].full;}
+  document.addEventListener('pointerover',warm,{passive:true});document.addEventListener('touchstart',warm,{passive:true});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&ov.classList.contains('open'))close();});
+
+  // custom outfit
+  var forWho='Women', occ='Formal';
+  function renderCustom(){
+    document.getElementById('forOpts').innerHTML=['Women','Baby Girl'].map(function(v){return '<button type="button" class="opt tap'+(v===forWho?' on':'')+'" data-for="'+v+'">'+v+'</button>';}).join('');
+    document.getElementById('occOpts').innerHTML=['Casual','Formal','Wedding','Party'].map(function(v){return '<button type="button" class="opt tap'+(v===occ?' on':'')+'" data-occ="'+v+'">'+v+'</button>';}).join('');
+    document.getElementById('customBtn').href=WA+encodeURIComponent('Assalam o Alaikum! I want a customized outfit.\nFor: '+forWho+'\nOccasion: '+occ+'\nI will share my fabric and design picture.');
+  }
+  document.getElementById('custom').addEventListener('click',function(e){var a=e.target.closest('[data-for]');if(a){forWho=a.getAttribute('data-for');renderCustom();}var b=e.target.closest('[data-occ]');if(b){occ=b.getAttribute('data-occ');renderCustom();}});
+  renderCustom();
+
+  // save contact
+  document.getElementById('saveBtn').onclick=function(){
+    var vcf='BEGIN:VCARD\nVERSION:3.0\nFN:Naqsh Zarwan Boutique\nORG:Naqsh Zarwan Online Boutique\nTEL;TYPE=CELL:+923313243523\nURL:https://nasqshzarwan.vercel.app/\nEND:VCARD';
+    var url=URL.createObjectURL(new Blob([vcf],{type:'text/vcard'}));
+    var a=document.createElement('a');a.href=url;a.download='Naqsh-Zarwan.vcf';document.body.appendChild(a);a.click();a.remove();
+    setTimeout(function(){URL.revokeObjectURL(url);},2000);
+    document.getElementById('saveLabel').textContent='Saved ✓';
+  };
+  // share
+  var SITE='https://nasqshzarwan.vercel.app/';
+  function shareSite(){
+    if(navigator.share){navigator.share({title:'Naqsh Zarwan',text:'Naqsh Zarwan Online Boutique',url:SITE}).catch(function(){});}
+    else if(navigator.clipboard){navigator.clipboard.writeText(SITE).then(function(){var c=document.getElementById('copied');c.textContent='Link copied ✓';setTimeout(function(){c.textContent='';},2500);});}
+  }
+  document.getElementById('shareBtn').onclick=shareSite;
+  document.getElementById('shareStore').onclick=shareSite;
+
+  // scroll reveal
+  var revs=document.querySelectorAll('.rev');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('shown');io.unobserve(en.target);}});},{threshold:.12});
+    revs.forEach(function(r){io.observe(r);});
+  } else revs.forEach(function(r){r.classList.add('shown');});
+})();
+</script>
+</body>
+</html>

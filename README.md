@@ -1,13 +1,17 @@
-# Naqsh Zarwan — Digital Visiting Card
+# Naqsh Zarwan — Luxury Boutique Website
 
-Mobile-first web visiting card for **Naqsh Zarwan Online Boutique** (women & baby girls, custom stitching).
+Black & gold boutique website for **Naqsh Zarwan** (women & baby girls, bridal & festive, custom stitching).
 
-- WhatsApp orders: +92 331 3243523
-- Instagram: [@naqsh_zarwan](https://www.instagram.com/naqsh_zarwan) · TikTok: [@naqsh_zarwan1](https://www.tiktok.com/@naqsh_zarwan1)
+Live: https://nasqshzarwan.vercel.app/ — Vercel deploys automatically from `main`.
 
-## Publish with GitHub Pages
-Settings → Pages → Source: **Deploy from a branch** → Branch: `main` / `(root)` → Save.
-Live site: https://nasqshzarwan.vercel.app/ (Vercel deploys automatically from `main`). Store QR code: `images/store-qr.png`.
+- `index.html` — the main website (hero, categories, collection with filters & quick view, bridal edit, women & kids rails, custom stitching request, how to order, socials, visit & QR codes, footer)
+- `card.html` — the earlier mobile digital visiting card
+- `js/lenis.min.js` — smooth scrolling (Lenis, MIT licence)
+- `images/thumb/` small card pictures (440 px WebP), `images/full/` large pictures (1000 px WebP)
 
-## Edit products
-All products are listed in the `P` array near the bottom of `index.html`. Card pictures are small WebP files in `images/thumb/` (about 440 px wide), and the large pictures shown when a dress is tapped are in `images/full/` (1000 px). Use the same file name in both folders.
+## Add or edit a product
+Find the `P` list near the bottom of `index.html`. Each product looks like:
+`{id:'w10',cat:'Women',isNew:1,name:'...',note:'...',img:'w-my-dress.jpg'}`
+Put `w-my-dress.webp` in both `images/thumb/` and `images/full/`. Add `fest:1` to show it under Bridal & Festive, `colors:[...]` for colour choices.
+
+Orders go to WhatsApp +92 331 3243523.
