@@ -4,7 +4,7 @@ Black & gold boutique website for **Naqsh Zarwan** (women & baby girls, bridal &
 
 Live: https://nasqshzarwan.vercel.app/ — Vercel deploys automatically from `main`.
 
-- `index.html` — the main website (hero, categories, collection with filters & quick view, bridal edit, women & kids rails, custom stitching request, how to order, socials, visit & QR codes, footer)
+- `index.html` — the store: hero, categories, New In with filters, product view (colour, size, add to bag, wishlist), bridal banner, women & kids rails, custom stitching, FAQs, Instagram, WhatsApp updates, footer. Bag and wishlist are saved on the visitor’s phone and checkout sends the full order on WhatsApp.
 - `card.html` — the earlier mobile digital visiting card
 - `js/lenis.min.js` — smooth scrolling (Lenis, MIT licence)
 - `images/thumb/` small card pictures (440 px WebP), `images/full/` large pictures (1000 px WebP)
