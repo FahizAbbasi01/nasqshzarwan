@@ -321,14 +321,14 @@ footer{border-top:1px solid var(--line);padding:70px 0 30px;background:#080808}
 
 <section class="sec" id="women" aria-labelledby="wT">
   <div class="wrap">
-    <div class="head rv"><div><div class="eyebrow">Women</div><h2 class="title" id="wT">Everyday to Occasion</h2></div><div class="arrows"><button data-rail="wRail" data-d="-1" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 6l-6 6 6 6"/></svg></button><button data-rail="wRail" data-d="1" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+    <div class="head rv"><div><div class="eyebrow">Women</div><h2 class="title" id="wT">Everyday to Occasion</h2></div><div style="display:flex;gap:18px;align-items:center"><button class="viewall" data-tab="Women">View all</button><div class="arrows"><button data-rail="wRail" data-d="-1" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 6l-6 6 6 6"/></svg></button><button data-rail="wRail" data-d="1" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6l6 6-6 6"/></svg></button></div></div></div>
     <div class="rail" id="wRail"></div>
   </div>
 </section>
 
 <section class="sec" id="kids" style="padding-top:0" aria-labelledby="kT">
   <div class="wrap">
-    <div class="head rv"><div><div class="eyebrow">Kids · Sizes 24–34</div><h2 class="title" id="kT">Little Ones</h2></div><div class="arrows"><button data-rail="kRail" data-d="-1" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 6l-6 6 6 6"/></svg></button><button data-rail="kRail" data-d="1" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6l6 6-6 6"/></svg></button></div></div>
+    <div class="head rv"><div><div class="eyebrow">Kids · Sizes 24–34</div><h2 class="title" id="kT">Little Ones</h2></div><div style="display:flex;gap:18px;align-items:center"><button class="viewall" data-tab="Kids">View all</button><div class="arrows"><button data-rail="kRail" data-d="-1" aria-label="Previous"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 6l-6 6 6 6"/></svg></button><button data-rail="kRail" data-d="1" aria-label="Next"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 6l6 6-6 6"/></svg></button></div></div></div>
     <div class="rail" id="kRail"></div>
   </div>
 </section>
@@ -440,7 +440,76 @@ var WS=['S','M','L','XL','Custom'],KS=['24','26','28','30','32','34','Custom'];
 var SW={Pink:'#F2B8C6',Lavender:'#C9B3E0','Mint Green':'#BFE0C8',Yellow:'#F3E39A',Peach:'#F5C2A6','Sky Blue':'#B7D3EE','Off White':'#F4EFE6',Grey:'#A9AAAE',Green:'#B9D3B5'};
 var SHORT={w4:'Lilac Sharara Set',w2:'Appliqué Koti 3-Piece',w5:'Mirror-Work Suit',w3:'Black Embroidered Suit',w1:'Emerald Suit, Printed Shalwar',w6:'Grey Rose Embroidered Suit',w7:'Lilac Suit, Purple Dupatta',w8:'Teal Appliqué Palazzo Set',w9:'Ivory Leaf Print Suit',rw:'Red Thread-Work Suit',tl:'Teal Appliqué Suit',bp:'Block Print Appliqué Suit',he:'Hand Embroidered Suit',em:'Embroidered Suit',k11:'Beige Embroidered Suit',k1:'Mustard Lace Suit',k2:'Pink Angrakha & Sharara',k3:'Blush Hand-Embroidered Suit',k4:'Grey Hand-Embroidered Suit',k5:'Lavender Suit, Mint Dupatta',k6:'Black Appliqué Jacket Set',k7:'Emerald Border Suit',k8:'Black Suit, Print Shalwar',k9:'Black Appliqué Shalwar Suit',k10:'Peach Embroidered Suit',kh:'Khaddar Print Suit',kw:'Winter Frock'};
 var TYPE={w4:'3-Piece · Sharara',w2:'3-Piece · Koti',w5:'3-Piece',w3:'3-Piece',w1:'3-Piece',w6:'3-Piece',w7:'3-Piece',w8:'3-Piece · Palazzo',w9:'2-Piece',rw:'3-Piece',tl:'3-Piece',bp:'3-Piece',he:'3-Piece',em:'3-Piece',k11:'3-Piece',k1:'3-Piece',k2:'Frock & Sharara',k3:'3-Piece',k4:'3-Piece',k5:'3-Piece',k6:'Jacket Set',k7:'2-Piece',k8:'2-Piece',k9:'3-Piece',k10:'3-Piece',kh:'2-Piece',kw:'Frock'};
-var P=[
+var P=[{"id": "n00", "cat": "Women", "isNew": 1, "name": "Parrot Green Embroidered Suit", "note": "Parrot green shirt with a royal blue embroidered panel.", "img": "n00.jpg"},
+{"id": "n01", "cat": "Kids", "isNew": 1, "name": "Ivory Gold Gown", "note": "Ivory flared gown with gold border and net dupatta.", "img": "n01.jpg", "fest": 1},
+{"id": "n02", "cat": "Women", "isNew": 1, "name": "Green Gold-Work Kurta Set", "note": "Green straight shirt with gold detailing and trousers.", "img": "n02.jpg"},
+{"id": "n03", "cat": "Kids", "isNew": 1, "name": "Emerald Frock & Sharara", "note": "Embroidered emerald frock with matching sharara.", "img": "n03.jpg"},
+{"id": "n08", "cat": "Kids", "isNew": 1, "name": "Olive Peplum & Dhoti Set", "note": "Olive peplum with gold embroidery and brown dhoti shalwar.", "img": "n08.jpg", "altimg": "n08-alt.jpg"},
+{"id": "n05", "cat": "Kids", "isNew": 1, "name": "Magenta Anarkali Gown", "note": "Floor-length magenta anarkali with gold border and dupatta.", "img": "n05.jpg", "fest": 1},
+{"id": "n06", "cat": "Kids", "isNew": 1, "name": "Pink Floral Sharara Set", "note": "White and pink floral shirt with lace sharara.", "img": "n06.jpg"},
+{"id": "n07", "cat": "Kids", "isNew": 1, "name": "Lilac Palazzo Set", "note": "Lilac embroidered kurta with bell sleeves and palazzo.", "img": "n07.jpg"},
+{"id": "n09", "cat": "Kids", "isNew": 1, "name": "Sky Blue Kurta Set", "note": "Embroidered sky blue kurta with navy trousers.", "img": "n09.jpg"},
+{"id": "n12", "cat": "Kids", "isNew": 1, "name": "Maroon Lace Frock & Dhoti", "note": "Maroon frock with lace hem and dhoti shalwar.", "img": "n12.jpg", "altimg": "n12-alt.jpg"},
+{"id": "n13", "cat": "Kids", "isNew": 1, "name": "Plum Velvet Kurta", "note": "Plum kurta with silver embroidery and white trousers.", "img": "n13.jpg", "fest": 1},
+{"id": "n14", "cat": "Kids", "isNew": 1, "name": "Pink Frock & Sharara", "note": "Pink frock with white piping and sharara.", "img": "n14.jpg", "altimg": "n14-alt.jpg"},
+{"id": "n18", "cat": "Kids", "isNew": 1, "name": "Mustard Frock & Dhoti", "note": "Mustard frock with lace hem and dhoti shalwar.", "img": "n18.jpg"},
+{"id": "n20", "cat": "Women", "isNew": 1, "name": "Sage Embroidered Suit", "note": "Sage green shirt with ivory embroidery and dupatta.", "img": "n20.jpg"},
+{"id": "n21", "cat": "Women", "isNew": 1, "name": "Lilac Embroidered Suit", "note": "Lilac shirt with neckline embroidery and chiffon dupatta.", "img": "n21.jpg"},
+{"id": "n22", "cat": "Women", "isNew": 1, "name": "Purple Suit, Printed Trouser", "note": "Purple shirt with ivory work and printed trouser.", "img": "n22.jpg"},
+{"id": "n23", "cat": "Women", "isNew": 1, "name": "Charcoal Embroidered Suit", "note": "Charcoal shirt with ivory embroidery and dupatta.", "img": "n23.jpg"},
+{"id": "n24", "cat": "Women", "isNew": 1, "name": "Chocolate Suit, Printed Trouser", "note": "Chocolate brown shirt with ivory work and printed trouser.", "img": "n24.jpg"},
+{"id": "n25", "cat": "Women", "isNew": 1, "name": "Bottle Green Printed Shalwar Suit", "note": "Bottle green shirt with printed shalwar and dupatta.", "img": "n25.jpg"},
+{"id": "n26", "cat": "Women", "isNew": 1, "name": "Charcoal Block Print Suit", "note": "Charcoal shirt with block print dupatta.", "img": "n26.jpg"},
+{"id": "n27", "cat": "Women", "isNew": 1, "name": "Beige Appliqué Suit", "note": "Beige shirt with appliqué and maroon dupatta.", "img": "n27.jpg"},
+{"id": "n28", "cat": "Women", "isNew": 1, "name": "Mustard Suit, Pink Dupatta", "note": "Mustard embroidered shirt with pink chiffon dupatta.", "img": "n28.jpg", "full": "n28-full.jpg"},
+{"id": "n29", "cat": "Women", "isNew": 1, "name": "Pink Chikankari Suit", "note": "Pink shirt with chikankari dupatta and white trouser.", "img": "n29.jpg", "full": "n29-full.jpg"},
+{"id": "n30", "cat": "Women", "isNew": 1, "name": "Khaki Thread-Work Suit", "note": "Khaki shirt with red thread-work and dupatta.", "img": "n30.jpg"},
+{"id": "n31", "cat": "Women", "isNew": 1, "name": "Teal Printed Dupatta Suit", "note": "Teal shirt with printed dupatta and trouser.", "img": "n31.jpg"},
+{"id": "n32", "cat": "Kids", "isNew": 1, "name": "Yellow Frock & Shalwar", "note": "Yellow embroidered frock with pink dupatta.", "img": "n32.jpg"},
+{"id": "n33", "cat": "Women", "isNew": 1, "name": "Maroon Block Print Suit", "note": "Maroon block print shirt with black dupatta.", "img": "n33.jpg"},
+{"id": "n34", "cat": "Women", "isNew": 1, "name": "Ivory Thread-Work Suit", "note": "Ivory shirt with red and mustard thread-work.", "img": "n34.jpg", "full": "n34-full.jpg"},
+{"id": "n35", "cat": "Women", "isNew": 1, "name": "Maroon Print Appliqué Suit", "note": "Printed maroon shirt with appliqué dupatta.", "img": "n35.jpg", "full": "n35-full.jpg"},
+{"id": "n36", "cat": "Women", "isNew": 1, "name": "Black Motif Suit", "note": "Black shirt with ivory motifs and dupatta.", "img": "n36.jpg"},
+{"id": "n37", "cat": "Women", "isNew": 1, "name": "Magenta Mirror-Work Suit", "note": "Magenta shirt with mirror-work and dupatta.", "img": "n37.jpg", "fest": 1},
+{"id": "n38", "cat": "Women", "isNew": 1, "name": "Dusty Rose Chikankari Suit", "note": "Dusty rose shirt with ivory chikankari and dupatta.", "img": "n38.jpg"},
+{"id": "n39", "cat": "Women", "isNew": 1, "name": "Navy Block Print Suit", "note": "Navy block print dupatta with white trouser.", "img": "n39.jpg"},
+{"id": "n40", "cat": "Women", "isNew": 1, "name": "Plum Embroidered Suit", "note": "Plum shirt with silver embroidery and dupatta.", "img": "n40.jpg", "fest": 1},
+{"id": "n41", "cat": "Women", "isNew": 1, "name": "Pink Embroidered Maxi", "note": "Pink flared maxi with embroidered border.", "img": "n41.jpg", "fest": 1},
+{"id": "n42", "cat": "Women", "isNew": 1, "name": "Green Smocked Maxi", "note": "Green maxi with smocked yoke and embroidery.", "img": "n42.jpg", "full": "n42-full.jpg"},
+{"id": "n43", "cat": "Women", "isNew": 1, "name": "Ivory Nikah Maxi", "note": "Ivory maxi with black and gold border work.", "img": "n43.jpg", "fest": 1},
+{"id": "n44", "cat": "Kids", "isNew": 1, "name": "Beige Long Coat Set", "note": "Beige long coat with black trim and shalwar.", "img": "n44.jpg"},
+{"id": "n45", "cat": "Kids", "isNew": 1, "name": "Sage Party Gown", "note": "Sage green gown with embroidered dupatta.", "img": "n45.jpg", "fest": 1},
+{"id": "n46", "cat": "Women", "isNew": 1, "name": "Ivory & Black Print Suit", "note": "Ivory print with black leaves and red embroidery.", "img": "n46.jpg"},
+{"id": "n47", "cat": "Women", "isNew": 1, "name": "Magenta Suit, Teal Dupatta", "note": "Magenta shirt with embroidered hem and teal dupatta.", "img": "n47.jpg"},
+{"id": "n48", "cat": "Women", "isNew": 1, "name": "Grey Leaf Print Suit", "note": "Grey leaf print shirt with embroidered neckline.", "img": "n48.jpg", "full": "n48-full.jpg"},
+{"id": "n49", "cat": "Women", "isNew": 1, "name": "Purple Embroidered Maxi", "note": "Purple maxi with gold motifs.", "img": "n49.jpg", "fest": 1},
+{"id": "n50", "cat": "Women", "isNew": 1, "name": "Lilac Suit, Printed Trouser", "note": "Lilac shirt with printed trouser and dupatta.", "img": "n50.jpg"},
+{"id": "n51", "cat": "Kids", "isNew": 1, "name": "Blue Frock & Yellow Shalwar", "note": "Blue printed frock with yellow shalwar.", "img": "n51.jpg"},
+{"id": "n53", "cat": "Women", "isNew": 1, "name": "Sky Blue Thread-Work Suit", "note": "Sky blue shirt with colourful thread-work.", "img": "n53.jpg", "full": "n53-full.jpg"},
+{"id": "n54", "cat": "Women", "isNew": 1, "name": "Black Gold-Work Suit", "note": "Black shirt with gold embroidery and dupatta.", "img": "n54.jpg"},
+{"id": "n55", "cat": "Kids", "isNew": 1, "name": "Hot Pink Kurta Shalwar", "note": "Hot pink kurta with black embroidery and shalwar.", "img": "n55.jpg"},
+{"id": "n56", "cat": "Kids", "isNew": 1, "name": "Green Embroidered Kurta Shalwar", "note": "Green kurta with red embroidery and shalwar.", "img": "n56.jpg"},
+{"id": "n57", "cat": "Kids", "isNew": 1, "name": "Green Jacket & Shalwar Set", "note": "Green kurta with embroidered jacket and shalwar.", "img": "n57.jpg"},
+{"id": "n58", "cat": "Kids", "isNew": 1, "name": "Beige Floral Kurta Set", "note": "Beige floral print kurta with trouser.", "img": "n58.jpg", "full": "n58-full.jpg"},
+{"id": "n59", "cat": "Kids", "isNew": 1, "name": "Red Kurta Set", "note": "Red kurta with beige trouser.", "img": "n59.jpg", "full": "n59-full.jpg"},
+{"id": "n60", "cat": "Kids", "isNew": 1, "name": "Pink Print Kurta Set", "note": "Pink print kurta with matching trouser.", "img": "n60.jpg", "full": "n60-full.jpg"},
+{"id": "n61", "cat": "Kids", "isNew": 1, "name": "Dark Green Print Kurta", "note": "Dark green print kurta with black trouser.", "img": "n61.jpg", "full": "n61-full.jpg"},
+{"id": "n62", "cat": "Kids", "isNew": 1, "name": "Taupe Print Frock", "note": "Taupe print frock with matching trouser.", "img": "n62.jpg", "full": "n62-full.jpg"},
+{"id": "n63", "cat": "Kids", "isNew": 1, "name": "Ivory & Blue Print Kurta", "note": "Ivory kurta with blue print and navy trouser.", "img": "n63.jpg", "full": "n63-full.jpg"},
+{"id": "n64", "cat": "Kids", "isNew": 1, "name": "Grey Floral Kurta Set", "note": "Grey floral kurta with black trouser.", "img": "n64.jpg", "full": "n64-full.jpg"},
+{"id": "n65", "cat": "Kids", "isNew": 1, "name": "Orange Print Kurta Set", "note": "Orange print kurta with maroon trouser.", "img": "n65.jpg", "full": "n65-full.jpg"},
+{"id": "n66", "cat": "Kids", "isNew": 1, "name": "Forest Green Suit", "note": "Forest green kurta, trouser and dupatta.", "img": "n66.jpg"},
+{"id": "n67", "cat": "Kids", "isNew": 1, "name": "Black Stripe Kurta Set", "note": "Black kurta with ivory stripes and trouser.", "img": "n67.jpg", "full": "n67-full.jpg"},
+{"id": "n68", "cat": "Kids", "isNew": 1, "name": "Teen Tops & Jeans", "note": "Embroidered tops with jeans for 13–14 years.", "img": "n68.jpg"},
+{"id": "n69", "cat": "Kids", "isNew": 1, "name": "Maroon Khaddar Kurta", "note": "Soft khaddar kurta with embroidery. Size 34.", "img": "n69.jpg", "full": "n69-full.jpg"},
+{"id": "n70", "cat": "Kids", "isNew": 1, "name": "Mint Kurta Set", "note": "Mint kurta with dupatta.", "img": "n70.jpg"},
+{"id": "n71", "cat": "Kids", "isNew": 1, "name": "Blue Pleated Frock", "note": "Blue pleated frock with embroidered yoke.", "img": "n71.jpg"},
+{"id": "n72", "cat": "Kids", "isNew": 1, "name": "Maroon Embroidered Set", "note": "Maroon kurta with gold trim and dhoti shalwar.", "img": "n72.jpg"},
+{"id": "n73", "cat": "Kids", "isNew": 1, "name": "Black & White Print Set", "note": "Black kurta with white printed dupatta and shalwar.", "img": "n73.jpg"},
+{"id": "n75", "cat": "Kids", "isNew": 1, "name": "Mustard Kurta Set", "note": "Mustard kurta with dupatta and white shalwar.", "img": "n75.jpg"},
+{"id": "n76", "cat": "Kids", "isNew": 1, "name": "Blue Angrakha Set", "note": "Blue printed angrakha with trouser and dupatta.", "img": "n76.jpg"},
+{"id": "n77", "cat": "Kids", "isNew": 1, "name": "Rose Print Kurta Set", "note": "Rose print kurta with shalwar.", "img": "n77.jpg"},
+
     {id:'w4',fest:1,cat:'Women',isNew:1,badge:'BRIDAL',name:'Lilac Bridal Look',note:'Signature Collection. Lilac shirt and sharara with a cream net dupatta in lilac appliqué.',img:'w-lilac-bridal.jpg',pos:'55% 0%'},
     {id:'w2',fest:1,cat:'Women',isNew:1,badge:'PREMIUM',name:'Appliqué Koti 3-Piece',note:'Premium appliqué koti in ivory with magenta and mustard work, matching trouser and net dupatta.',img:'w-applique-koti.jpg',pos:'68% 40%'},
     {id:'w5',fest:1,cat:'Women',isNew:1,badge:'FESTIVE',name:'Bottle Green Mirror-Work Suit',note:'Embroidered neckline and all-over motifs with mirror work, plain trouser and embroidered chiffon dupatta.',img:'w-green-mirror.jpg',pos:'40% 0%'},
@@ -471,9 +540,9 @@ var P=[
   ].map(function(p){
   var b=function(n){return n.replace(/\.\w+$/,'');};
   p.full='images/full/'+b(p.full||p.img)+'.webp';p.thumb='images/thumb/'+b(p.img)+'.webp';
-  p.alt=p.full.indexOf('-full')>-1?p.full:null;
+  p.alt=p.altimg?'images/full/'+b(p.altimg)+'.webp':(p.full.indexOf('-full')>-1?p.full:null);
   p.pos=p.pos||'center top';p.sizes=p.sizes||(p.cat==='Kids'?KS:WS);
-  p.title=SHORT[p.id]||p.name;p.type=TYPE[p.id]||'';p.label=p.cat==='Kids'?'Kids':'Women';
+  p.title=SHORT[p.id]||p.name;p.type=TYPE[p.id]||(p.id.charAt(0)==='n'?(/Gown/.test(p.name)?'Gown':/Maxi/.test(p.name)?'Maxi':/Frock/.test(p.name)?'Frock Set':/Jeans/.test(p.name)?'Top & Jeans':/Kurta(?! Set)/.test(p.name)&&!/Shalwar|Set/.test(p.name)?'Kurta':'Suit'):'');p.label=p.cat==='Kids'?'Kids':'Women';
   p.b=p.fest?(p.badge&&p.badge!=='NEW'?p.badge:'Festive'):(p.isNew?'New':'');
   return p;});
 var by={};P.forEach(function(p){by[p.id]=p;});
@@ -497,10 +566,10 @@ function inTab(p){return tab==='All'||(tab==='New'?p.isNew:tab==='Bridal'?p.fest
 function renderGrid(){tEl.innerHTML=TABS.map(function(t){return '<button role="tab" aria-selected="'+(t===tab)+'" class="'+(t===tab?'on':'')+'" data-t="'+t+'">'+(t==='Bridal'?'Bridal & Festive':t)+'</button>';}).join('');
   var m=P.filter(inTab);gEl.innerHTML=m.slice(0,limit).map(card).join('');more.style.display=m.length>limit?'':'none';}
 tEl.onclick=function(e){var b=e.target.closest('[data-t]');if(!b)return;tab=b.getAttribute('data-t');limit=8;renderGrid();};
-more.onclick=function(){limit+=8;renderGrid();};
-document.querySelectorAll('[data-tab]').forEach(function(b){b.onclick=function(){tab=b.getAttribute('data-tab');limit=tab==='All'?99:8;renderGrid();go('#new');};});
+more.onclick=function(){limit+=12;renderGrid();};
+document.querySelectorAll('[data-tab]').forEach(function(b){b.onclick=function(){tab=b.getAttribute('data-tab');limit=200;renderGrid();go('#new');};});
 renderGrid();
-function rails(){document.getElementById('wRail').innerHTML=P.filter(function(p){return p.cat==='Women';}).map(card).join('');document.getElementById('kRail').innerHTML=P.filter(function(p){return p.cat==='Kids';}).map(card).join('');}
+function rails(){document.getElementById('wRail').innerHTML=P.filter(function(p){return p.cat==='Women';}).slice(0,14).map(card).join('');document.getElementById('kRail').innerHTML=P.filter(function(p){return p.cat==='Kids';}).slice(0,14).map(card).join('');}
 rails();
 document.querySelectorAll('[data-rail]').forEach(function(b){b.onclick=function(){var r=document.getElementById(b.getAttribute('data-rail'));r.scrollBy({left:+b.getAttribute('data-d')*r.clientWidth*.75,behavior:'smooth'});};});
 document.getElementById('ig').innerHTML=['w3','k3','w8','k6','w6','k11'].map(function(id){return '<a href="https://www.instagram.com/naqsh_zarwan" aria-label="Instagram"><img loading="lazy" src="'+by[id].thumb+'" alt=""></a>';}).join('');
